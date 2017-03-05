@@ -1,4 +1,4 @@
 List of objectives / curriculum
 
 
-List of project ideas
+**List of project ideas**
