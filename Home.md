@@ -8,7 +8,7 @@ The projects of [Gabor](https://github.com/szabgab/)
 
 # Tasks
 
-* [Send a Pull-request] to a GitHub project
+* [Send a Pull-request](PullRequest) to a GitHub project
 * Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
 * Hook up a project to Travis-CI
 
