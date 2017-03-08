@@ -10,7 +10,7 @@ The projects of [Gabor](https://github.com/szabgab/)
 
 * [Send a Pull-request](PullRequest) to a GitHub project
 * Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
-* Hook up a project to Travis-CI
+* Hook up a project to [Travis-CI]
 
 # Subjects (just a mix)
 
