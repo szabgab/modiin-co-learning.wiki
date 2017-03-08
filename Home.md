@@ -27,4 +27,4 @@
 * [370 free online programming resources](https://medium.freecodecamp.com/370-free-online-programming-computer-science-courses-you-can-start-this-month-fc5b9867769e)
 
 # Podcasts
-* http://www.codenewbie.org/
+* [CodeNewbie](http://www.codenewbie.org/) Stories from people on their coding journey.
