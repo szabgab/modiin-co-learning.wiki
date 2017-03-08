@@ -1,7 +1,7 @@
 # Learning objectives / Tracks
 
 * [Python Developer](Python)
-* Web front-end developer
+* [Web front-end developer](FrontEnd)
 * [DevOps Engineer](DevOps)
 
 # List of project ideas that people can get involved
