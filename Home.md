@@ -2,7 +2,7 @@
 
 * [Python Developer](Python)
 * Web front-end developer
-* [DevOps Engineer][DevOps]
+* [DevOps Engineer](DevOps)
 
 # List of project ideas that people can get involved
 
