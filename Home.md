@@ -1,6 +1,8 @@
-# Learning objectives
+# Learning objectives / Tracks
 
 * [Python Developer](Python)
+* Web front-end developer
+* [DevOps Engineer][DevOps]
 
 # List of project ideas that people can get involved
 
@@ -21,10 +23,15 @@
   * https://guides.github.com/activities/hello-world/
 * Writing Unit Tests
 * Configuring Travis-CI (Continuous Integration)
+* HTML
+* CSS
+* JavaScript
+* JQuery
 
 # Learning resources
 * https://www.freecodecamp.com/
 * [370 free online programming resources](https://medium.freecodecamp.com/370-free-online-programming-computer-science-courses-you-can-start-this-month-fc5b9867769e)
+* [EduMaven](https://edumaven.com/) training slides
 
 # Podcasts
 * [CodeNewbie](http://www.codenewbie.org/) Stories from people on their coding journey.
