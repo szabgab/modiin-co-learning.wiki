@@ -4,7 +4,8 @@
 
 # List of project ideas that people can get involved
 
-The projects of [Gabor](https://github.com/szabgab/)
+* The projects of [Gabor](https://github.com/szabgab/) especially the https://pydigger.com/ and https://codeandtalk.com/ projects.
+* [HaSadna](http://www.hasadna.org.il/) on [GitHub](https://github.com/hasadna/)
 
 # Tasks
 
