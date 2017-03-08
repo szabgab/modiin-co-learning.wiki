@@ -20,3 +20,9 @@ The projects of [Gabor](https://github.com/szabgab/)
   * https://guides.github.com/activities/hello-world/
 * Writing Unit Tests
 * Configuring Travis-CI (Continuous Integration)
+
+# Learning resources
+* https://www.freecodecamp.com/
+
+# Podcasts
+* http://www.codenewbie.org/
