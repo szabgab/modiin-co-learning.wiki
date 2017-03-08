@@ -15,6 +15,8 @@ The projects of [Gabor](https://github.com/szabgab/)
 # Subjects (just a mix)
 
 * Using Git
+  * https://git-scm.com/
 * Using GitHub
+  * https://guides.github.com/activities/hello-world/
 * Writing Unit Tests
 * Configuring Travis-CI (Continuous Integration)
