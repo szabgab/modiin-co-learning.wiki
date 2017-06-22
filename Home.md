@@ -23,6 +23,10 @@
 
 * Using Git
   * https://git-scm.com/
+  * [Version Control with Git](https://www.udacity.com/course/version-control-with-git--ud123)
+  * [GitHub and Collaboration](https://www.udacity.com/course/github-collaboration--ud456)
+  * [How to Use Git and GitHub](https://classroom.udacity.com/courses/ud775)
+
 * Using GitHub
   * https://guides.github.com/activities/hello-world/
 * Writing Unit Tests
