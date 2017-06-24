@@ -16,8 +16,12 @@
 # Tasks
 
 * [Send a Pull-request](PullRequest) to a GitHub project
-* Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
+* Send a pull-request after creating a branch
+* Fork the project [python-with-test](), set up Travis-CI and submit a PR from a branch. (we won't accept it but we will comment on the PR)
+* Take the repository. Write a test, set up Travis, send PR (we won't accept it but we will comment on the PR)
 * Hook up a project to [Travis-CI](Travis-CI)
+* Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
+
 
 # Subjects (just a mix)
 
