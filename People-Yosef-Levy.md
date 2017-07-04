@@ -1,2 +1,3 @@
-Learn Git
-Contribute to python project
+* Learn Git
+
+* Contribute to python project
