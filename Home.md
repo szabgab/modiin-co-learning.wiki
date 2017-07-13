@@ -17,7 +17,7 @@
 # Tasks
 
 * [Send a Pull-request](PullRequest) to a GitHub project
-* [Send Pull-request for CodeAndTalk](PullRequestForCodeAndTalk]
+* [Send Pull-request for CodeAndTalk](PullRequestForCodeAndTalk)
 * Send a pull-request after creating a branch
 * Fork the project [python-with-test](https://github.com/szabgab/co-learning-python-with-test), set up Travis-CI and submit a PR from a branch. (We we will comment on the PR)
 * Take the [python-without-test](https://github.com/szabgab/co-learning-python-without-test) repository. Write a test, set up Travis, send PR (We will comment on the PR)
