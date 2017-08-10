@@ -1,3 +1,13 @@
+# Tasks
+
+* [Send a Pull-request](PullRequest) to a GitHub project
+* [Send Pull-request for CodeAndTalk](PullRequestForCodeAndTalk)
+* Learn to [update a GitHub project](UpdateProject) after the original repo ('upstream') made progress
+* Fork the project [python-with-test](https://github.com/szabgab/co-learning-python-with-test), set up Travis-CI and submit a PR from a branch. (We we will comment on the PR)
+* Take the [python-without-test](https://github.com/szabgab/co-learning-python-without-test) repository. Write a test, set up Travis, send PR (We will comment on the PR)
+* Hook up a project to [Travis-CI](Travis-CI)
+* Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
+
 # Learning objectives / Tracks
 
 * [Python Developer](Python)
@@ -13,16 +23,6 @@
 * Analyze gpx files (speed, how steep the road was etc.), find routes that are crossing, find routes that are near-by.
 * [Language connector](https://github.com/poplardown/langconnector), the project of [Nastasya](https://github.com/poplardown)
 * [Porting Graphite to Python 3](https://github.com/graphite-project/graphite-web/issues/750)
-
-# Tasks
-
-* [Send a Pull-request](PullRequest) to a GitHub project
-* [Send Pull-request for CodeAndTalk](PullRequestForCodeAndTalk)
-* Send a pull-request after creating a branch
-* Fork the project [python-with-test](https://github.com/szabgab/co-learning-python-with-test), set up Travis-CI and submit a PR from a branch. (We we will comment on the PR)
-* Take the [python-without-test](https://github.com/szabgab/co-learning-python-without-test) repository. Write a test, set up Travis, send PR (We will comment on the PR)
-* Hook up a project to [Travis-CI](Travis-CI)
-* Add Unit tests to a project (Python, PHP, Ruby, Perl, JavaScript, C#, Java)
 
 
 # Subjects (just a mix)
