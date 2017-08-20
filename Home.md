@@ -1,1 +1,1 @@
-Moved to [README.md]
+Moved to [README](https://github.com/szabgab/modiin-co-learning/)
