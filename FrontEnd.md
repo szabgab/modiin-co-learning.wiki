@@ -1,8 +1,1 @@
-# Front-end web developer
-
-* HTML
-* CSS
-* JavaScript
-* JQuery
-* AngularJS
-* React
+Moved to https://github.com/szabgab/modiin-co-learning/
