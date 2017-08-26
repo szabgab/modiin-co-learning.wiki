@@ -1,1 +1,0 @@
-Moved to https://github.com/szabgab/modiin-co-learning/
